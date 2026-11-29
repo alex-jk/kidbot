@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+venv/
+vosk-ru/
+*.zip
+*.wav
+*.onnx
